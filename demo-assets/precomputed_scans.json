@@ -1,0 +1,27 @@
+{
+  "demo_1.jpg": {
+    "ocr_results": [],
+    "yolo_results": [],
+    "flags": []
+  },
+  "demo_2.jpg": {
+    "ocr_results": [],
+    "yolo_results": [],
+    "flags": []
+  },
+  "demo_3.jpg": {
+    "ocr_results": [],
+    "yolo_results": [],
+    "flags": []
+  },
+  "demo_4.jpg": {
+    "ocr_results": [],
+    "yolo_results": [],
+    "flags": []
+  },
+  "demo_5.jpg": {
+    "ocr_results": [],
+    "yolo_results": [],
+    "flags": []
+  }
+}

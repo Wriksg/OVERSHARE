@@ -1,0 +1,10 @@
+pytesseract
+ultralytics
+pillow
+exifread
+fastapi
+uvicorn
+opencv-python
+tqdm
+python-multipart
+requests
