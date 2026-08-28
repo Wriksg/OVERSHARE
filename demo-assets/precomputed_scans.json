@@ -1,25 +1,5 @@
 {
-  "demo_1.jpg": {
-    "ocr_results": [],
-    "yolo_results": [],
-    "flags": []
-  },
-  "demo_2.jpg": {
-    "ocr_results": [],
-    "yolo_results": [],
-    "flags": []
-  },
-  "demo_3.jpg": {
-    "ocr_results": [],
-    "yolo_results": [],
-    "flags": []
-  },
-  "demo_4.jpg": {
-    "ocr_results": [],
-    "yolo_results": [],
-    "flags": []
-  },
-  "demo_5.jpg": {
+  "a41f89299c508cadfa2e5346226191811645b9d01a6e191e21ce6445b49ab7e8": {
     "ocr_results": [],
     "yolo_results": [],
     "flags": []
